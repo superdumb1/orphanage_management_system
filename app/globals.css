@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-shaded: var(--bg-shaded);
+  --color-bg: var(--bg-primary);
+  --color-text: var(--text-primary);
+  --color-primary: var(--primary);
+  --color-card: var(--card);
+}
+
+:root {
+  --bg-primary: #000000;
+  --text-primary: #ffffff;
+  --bg-invert: #ffffff;
+  --bg-shaded: #111111;
+  --primary: #1d4a75;
+  --card: #142f4e;
+}
+
+.light {
+  --bg-primary: #ffffff;
+  --bg-shaded: #f5f5f5;
+  --bg-invert: #000000;
+  --text-primary: #0d1f2d;
+  --primary: #2a6aaa;
+  --card: #f1f5f9;
+}
+
+body {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
